@@ -1,9 +1,9 @@
 {
-  "source_proxies": 1984,
-  "valid_proxies": 1979,
-  "dropped_proxies": 5,
-  "invalid_drops": 5,
-  "invalid_drop_ratio": 0.0025201612903225806,
+  "source_proxies": 1995,
+  "valid_proxies": 1993,
+  "dropped_proxies": 2,
+  "invalid_drops": 2,
+  "invalid_drop_ratio": 0.0010025062656641604,
   "removed_proxy_groups": 0,
   "removed_rules": 0,
   "output": "clash_fixed.yaml"
